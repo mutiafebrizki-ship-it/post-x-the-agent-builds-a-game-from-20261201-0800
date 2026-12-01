@@ -25,12 +25,12 @@ to hop again.
 `?auto=1` runs the demo autopilot, which plays the real game with the same
 keys a human would press — that is how the gameplay in the video was
 recorded. `?seed=7` replays the layout the autopilot won on in testing
-(44 seconds, 26 landings, 2 stars). The autopilot restarts a fresh run
+(Score 509 · 7 stars · 234 m · 41 s left). The autopilot restarts a fresh run
 shortly after a win or a loss, so the demo never stops.
 
-Playtested headless in Chromium: the autopilot won the seeded run in 44.1 s
-(height 234 m, 26 landings), and a human player can win it too — every cloud
-is always within one bounce's reach.
+Playtested headless in Chromium: the autopilot won the seeded run
+(Score 509, 7 stars, 234 m, 41 s to spare), and a human player can win it
+too — every cloud is always within one bounce's reach.
 
 ## The video
 
